@@ -40,6 +40,6 @@
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/blob/master/hilfe1.PNG)
 
 
-![](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/blob/master/stopp1.PNG)
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/blob/master/UC_7.JPG)
 
 
