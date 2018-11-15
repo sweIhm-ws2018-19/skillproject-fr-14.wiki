@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-14/master/Fachklassendiagramm.jpg)
