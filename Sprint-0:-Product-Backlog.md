@@ -22,8 +22,8 @@
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/blob/master/Tasche_packen.png)
 
 ## Anwendungsfallbeschreibungen
-![](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/blob/master/zuordnung1.PNG)
 
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/blob/master/UC_1.JPG)
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/blob/master/begruessung1.PNG)
 
