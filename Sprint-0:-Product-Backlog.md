@@ -19,6 +19,8 @@
 
 
 ## Anwendungsfalldiagramm
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/blob/master/Tasche_packen.png)
+
 ## Anwendungsfallbeschreibungen
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/blob/master/zuordnung1.PNG)
 
