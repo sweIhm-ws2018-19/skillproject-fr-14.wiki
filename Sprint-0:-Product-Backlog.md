@@ -28,7 +28,7 @@
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/blob/master/begruessung1.PNG)
 
 
-![](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/blob/master/listeuni1.PNG)
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/blob/master/UC_3.JPG)
 
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/blob/master/listewetter1.PNG)
