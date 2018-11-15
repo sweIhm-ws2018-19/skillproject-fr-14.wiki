@@ -2,7 +2,7 @@
 
 ## Sprint 0
 * [statischer Prototyp](https://app.invocable.com/shared/projects/4f6f711f2245150756c55b2bf999190f57c315d8)
-* [Sprint 0: Product Backlog](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/wiki/Sprint-0:-Product-Backlog)
+* [Sprint 0: User Stories und Anwendungsfalldiagramme](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/wiki/User-Stories-und-Anwendungsfalldiagramme)
 * [Sprint 0: Fachklassendiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/wiki/Fachklassendiagramm---Fachklassenmodell)
 
 ## Übungsblätter
