@@ -8,7 +8,7 @@
 ## Sprint 1
 * [Sprintziel](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/wiki/Sprintziel)
 * [Travis-CI](https://travis-ci.org/sweIhm-ws2018-19/skillproject-fr-14)
-* [Sonarcube !noch updaten!](https://sonarcloud.io/organizations/sweihmws2018-19/projects)
+* [Sonarcube](https://sonarcloud.io/dashboard?id=alexa-skills-kit-samples%3Apack_bag)
 
 ## Übungsblätter
 * [Übungsblatt 1](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/wiki/1.-Übungsblatt:-UML-Klassen--und--Objektdiagramme)
