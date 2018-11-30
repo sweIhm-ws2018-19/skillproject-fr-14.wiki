@@ -11,6 +11,9 @@
 * [Sonarcube](https://sonarcloud.io/dashboard?id=alexa-skills-kit-samples%3Apack_bag)
 * [UML-Diagramme](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/wiki/UML-Diagramme)
 
+## Sprint 2
+* [Sprintziel]
+
 ## Übungsblätter
 * [Übungsblatt 1](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/wiki/1.-Übungsblatt:-UML-Klassen--und--Objektdiagramme)
 * [Übungsblatt 2](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/wiki/2.-Übungsblatt:-UML-Anwendungsfall-,-Aktivitäts--und-Sequenzdiagramme)
