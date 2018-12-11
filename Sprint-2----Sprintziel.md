@@ -21,7 +21,6 @@ Die wesentlichen User-Stories dabei sind:
 **Skills:**
 * Stopp
 * Verabschiedung
-* Einpackliste Wetter
 
 **Aufgaben:**
 * Datenbank Verknüpfung herstellen
