@@ -17,7 +17,7 @@
 * [Sprintziel](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/wiki/Sprint-2----Sprintziel)
 * [UML-Diagramme](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/wiki/UML-Diagramme---Sprint-2)
 
-## Sprint 2
+## Sprint 3
 * [Sprintziel]()
 
 ## Übungsblätter
