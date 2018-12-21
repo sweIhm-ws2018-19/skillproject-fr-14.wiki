@@ -3,5 +3,6 @@ Im dritten Sprint soll die Verbindung zum ZPA auch im Developer funktionieren un
 
 **Aufgaben**
 * Verabschiedung terminiert
+* Abfangen von nicht erkannten Eingaben -> Skill terminiert nicht sondern fragt erneut
 * Artikel bei Ausgabe der Gegenstände
-* Github Pages(?) -> Beschreibung bei 3. Sprint
+* Github Pages
