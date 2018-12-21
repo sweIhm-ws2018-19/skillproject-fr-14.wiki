@@ -8,3 +8,5 @@ Im dritten Sprint soll die Verbindung zum ZPA auch im Developer funktionieren un
 * Artikel bei Ausgabe der Gegenstände
 * Test Coverage erhöhen
 * Github Pages
+
+**relevante User Stories/Issues**
