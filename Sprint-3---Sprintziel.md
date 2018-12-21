@@ -10,3 +10,8 @@ Im dritten Sprint soll die Verbindung zum ZPA auch im Developer funktionieren un
 * Github Pages
 
 **relevante User Stories/Issues**
+* [ZPA-Stundenplanabfrage](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/issues/30)
+* [Day-Klasse](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/issues/32)
+* [Verabschiedung](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/issues/18)
+* [Tests](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/issues/31)
+* [Sonarcube](https://github.com/sweIhm-ws2018-19/skillproject-fr-14/issues/27)
