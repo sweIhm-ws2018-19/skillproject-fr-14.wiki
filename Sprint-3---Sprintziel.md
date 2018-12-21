@@ -3,4 +3,5 @@ Im dritten Sprint soll die Verbindung zum ZPA auch im Developer funktionieren un
 
 **Aufgaben**
 * Verabschiedung terminiert
-* Artikel bei Ausgabe der Gegenstände 
+* Artikel bei Ausgabe der Gegenstände
+* Github Pages(?) -> Beschreibung bei 3. Sprint
